@@ -1,9 +1,13 @@
 {
-  "date": "2026-11-28T17:05:21.255Z",
-  "headline": "SpaceX authorized for satellite AI data centers",
-  "summary": "SpaceX has received authorization from the FCC to deploy satellites for AI data centers. The Starmind constellation will support orbital computing operations.",
-  "topStoryId": "spacex-authorized-for-satellite-ai-data-centers",
+  "date": "2026-11-28T22:47:28.600Z",
+  "headline": "OpenAI files countersuit against Apple",
+  "summary": "Following a lawsuit filed by Apple earlier this summer, OpenAI has responded with a legal countersuit. The filing accuses Apple of unlawfully pressuring vendors.",
+  "topStoryId": "openai-files-countersuit-against-apple",
   "stats": [
+    {
+      "label": "companies",
+      "value": "2"
+    },
     {
       "label": "startups",
       "value": "2"
@@ -11,10 +15,6 @@
     {
       "label": "industry",
       "value": "2"
-    },
-    {
-      "label": "india-ai",
-      "value": "1"
     }
   ]
 }
