@@ -1,9 +1,13 @@
 {
-  "date": "2026-11-29T12:22:39.890Z",
-  "headline": "Bengaluru Deeptech Startup Combines Sniffer Dogs With AI for Cancer Detection",
-  "summary": "Dognosis created an AI model belonging to Meta's V-JEPA class of video and world models. The technology analyzes the respiratory patterns, brain activity, and body language of dogs.",
-  "topStoryId": "bengaluru-deeptech-startup-combines-sniffer-dogs-with-ai-for",
+  "date": "2026-11-29T20:47:12.563Z",
+  "headline": "OpenAI files countersuit against Apple",
+  "summary": "Following a lawsuit filed by Apple earlier this summer, OpenAI has responded with a legal countersuit. The filing accuses Apple of unlawfully pressuring vendors.",
+  "topStoryId": "openai-files-countersuit-against-apple",
   "stats": [
+    {
+      "label": "startups",
+      "value": "2"
+    },
     {
       "label": "india-ai",
       "value": "2"
@@ -11,10 +15,6 @@
     {
       "label": "companies",
       "value": "2"
-    },
-    {
-      "label": "startups",
-      "value": "1"
     }
   ]
 }
