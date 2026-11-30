@@ -1,20 +1,20 @@
 {
-  "date": "2026-11-30T02:14:03.233Z",
-  "headline": "OpenAI files countersuit against Apple",
-  "summary": "Following a lawsuit filed by Apple earlier this summer, OpenAI has responded with a legal countersuit. The filing accuses Apple of unlawfully pressuring vendors.",
-  "topStoryId": "openai-files-countersuit-against-apple",
+  "date": "2026-11-30T11:35:40.735Z",
+  "headline": "Bengaluru Deeptech Startup Combines Sniffer Dogs With AI for Cancer Detection",
+  "summary": "Dognosis created an AI model belonging to Meta's V-JEPA class of video and world models. The technology analyzes the respiratory patterns, brain activity, and body language of dogs.",
+  "topStoryId": "bengaluru-deeptech-startup-combines-sniffer-dogs-with-ai-for",
   "stats": [
     {
       "label": "startups",
       "value": "2"
     },
     {
-      "label": "india-ai",
+      "label": "companies",
       "value": "2"
     },
     {
-      "label": "companies",
-      "value": "2"
+      "label": "research",
+      "value": "1"
     }
   ]
 }
