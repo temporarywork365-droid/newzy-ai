@@ -1,15 +1,15 @@
 {
-  "date": "2026-12-01T00:25:47.192Z",
-  "headline": "Anthropic Postpones Next Model Training as CEO Advocates for AI Pace Regulations",
-  "summary": "Anthropic has delayed pretraining its upcoming AI model by six weeks. The delay comes as CEO Dario Amodei publicly calls for legislative measures to slow down frontier AI development.",
-  "topStoryId": "anthropic-postpones-next-model-training-as-ceo-advocates-for",
+  "date": "2026-12-01T16:27:45.079Z",
+  "headline": "Nvidia and SpaceX co-design space-ready AI servers",
+  "summary": "Nvidia collaborated with SpaceX to build a space-based AI server setup connecting 72 Rubin GPUs and 36 Vera CPUs. The compact, cableless system fits ground-level compute density into a much smaller space.",
+  "topStoryId": "nvidia-and-spacex-co-design-space-ready-ai-servers",
   "stats": [
     {
-      "label": "companies",
+      "label": "industry",
       "value": "2"
     },
     {
-      "label": "research",
+      "label": "robotics",
       "value": "2"
     },
     {
