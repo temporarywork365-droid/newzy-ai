@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-01T16:27:45.079Z",
+  "date": "2026-12-02T14:02:56.001Z",
   "headline": "Nvidia and SpaceX co-design space-ready AI servers",
   "summary": "Nvidia collaborated with SpaceX to build a space-based AI server setup connecting 72 Rubin GPUs and 36 Vera CPUs. The compact, cableless system fits ground-level compute density into a much smaller space.",
   "topStoryId": "nvidia-and-spacex-co-design-space-ready-ai-servers",
   "stats": [
     {
-      "label": "industry",
-      "value": "2"
+      "label": "regulation",
+      "value": "3"
     },
     {
-      "label": "robotics",
-      "value": "2"
+      "label": "startups",
+      "value": "3"
     },
     {
       "label": "india-ai",
