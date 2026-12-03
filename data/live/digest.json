@@ -1,15 +1,15 @@
 {
-  "date": "2026-12-02T14:02:56.001Z",
-  "headline": "Nvidia and SpaceX co-design space-ready AI servers",
-  "summary": "Nvidia collaborated with SpaceX to build a space-based AI server setup connecting 72 Rubin GPUs and 36 Vera CPUs. The compact, cableless system fits ground-level compute density into a much smaller space.",
-  "topStoryId": "nvidia-and-spacex-co-design-space-ready-ai-servers",
+  "date": "2026-12-03T16:27:21.969Z",
+  "headline": "Google launches Gemini 4 Live voice model with faster response times",
+  "summary": "Google has launched Gemini 4 Live, a voice AI model that responds three times faster than before. It also introduces a proactive video feature for developers to analyze live camera and screen feeds.",
+  "topStoryId": "google-launches-gemini-4-live-voice-model-with-faster-respon",
   "stats": [
     {
       "label": "regulation",
       "value": "3"
     },
     {
-      "label": "startups",
+      "label": "ai-tools",
       "value": "3"
     },
     {
