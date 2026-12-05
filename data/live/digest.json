@@ -1,19 +1,19 @@
 {
-  "date": "2026-12-05T16:36:52.616Z",
-  "headline": "Devin Creator Cognition Reaches $78 Billion Valuation After Raising $3 Billion",
-  "summary": "Cognition, the company behind the Devin software assistant, has seen its valuation surge to $78 billion after securing $3 billion in new capital. The firm plans to use these funds to advance AI agents that assist engineering teams.",
-  "topStoryId": "devin-creator-cognition-reaches-78-billion-valuation-after-r",
+  "date": "2026-12-05T22:51:29.588Z",
+  "headline": "OpenAI and Anthropic uncover weaknesses in online cryptography",
+  "summary": "OpenAI and Anthropic issued a joint statement revealing they independently discovered vulnerabilities in current internet cryptography. They stated these weaknesses are built into the mathematics of existing security systems.",
+  "topStoryId": "openai-and-anthropic-uncover-weaknesses-in-online-cryptograp",
   "stats": [
     {
       "label": "industry",
-      "value": "4"
-    },
-    {
-      "label": "companies",
-      "value": "3"
+      "value": "5"
     },
     {
       "label": "regulation",
+      "value": "2"
+    },
+    {
+      "label": "companies",
       "value": "2"
     }
   ]
