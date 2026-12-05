@@ -1,20 +1,20 @@
 {
-  "date": "2026-12-05T07:45:38.144Z",
+  "date": "2026-12-05T16:36:52.616Z",
   "headline": "Devin Creator Cognition Reaches $78 Billion Valuation After Raising $3 Billion",
   "summary": "Cognition, the company behind the Devin software assistant, has seen its valuation surge to $78 billion after securing $3 billion in new capital. The firm plans to use these funds to advance AI agents that assist engineering teams.",
   "topStoryId": "devin-creator-cognition-reaches-78-billion-valuation-after-r",
   "stats": [
     {
-      "label": "companies",
+      "label": "industry",
       "value": "4"
     },
     {
-      "label": "industry",
+      "label": "companies",
       "value": "3"
     },
     {
       "label": "regulation",
-      "value": "3"
+      "value": "2"
     }
   ]
 }
