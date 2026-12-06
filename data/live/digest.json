@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-05T22:51:29.588Z",
+  "date": "2026-12-06T12:39:12.366Z",
   "headline": "OpenAI and Anthropic uncover weaknesses in online cryptography",
   "summary": "OpenAI and Anthropic issued a joint statement revealing they independently discovered vulnerabilities in current internet cryptography. They stated these weaknesses are built into the mathematics of existing security systems.",
   "topStoryId": "openai-and-anthropic-uncover-weaknesses-in-online-cryptograp",
   "stats": [
     {
       "label": "industry",
-      "value": "5"
+      "value": "6"
     },
     {
       "label": "regulation",
