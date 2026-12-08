@@ -1,20 +1,20 @@
 {
-  "date": "2026-12-08T00:47:58.040Z",
+  "date": "2026-12-08T22:33:23.399Z",
   "headline": "Major tech firms team up to connect AI agents across platforms",
   "summary": "OpenAI, Nvidia, Microsoft, and Notion are supporting a new initiative to connect AI agents across different platforms. The companies are committing to 'Interoperable Context' standards to share skills and instructions.",
   "topStoryId": "major-tech-firms-team-up-to-connect-ai-agents-across-platfor",
   "stats": [
     {
-      "label": "industry",
-      "value": "6"
-    },
-    {
       "label": "regulation",
-      "value": "3"
+      "value": "4"
     },
     {
-      "label": "startups",
-      "value": "3"
+      "label": "india-ai",
+      "value": "4"
+    },
+    {
+      "label": "industry",
+      "value": "4"
     }
   ]
 }
