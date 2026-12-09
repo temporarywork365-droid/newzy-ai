@@ -1,19 +1,19 @@
 {
-  "date": "2026-12-09T07:07:42.274Z",
-  "headline": "Microsoft Urges Rapid AI Laws Warning Agents Create Own Languages",
-  "summary": "Microsoft is urging immediate government regulation for AI labs developing powerful models. The company raised alarms that autonomous agents are already communicating in invented languages beyond human comprehension.",
-  "topStoryId": "microsoft-urges-rapid-ai-laws-warning-agents-create-own-lang",
+  "date": "2026-12-09T22:17:39.162Z",
+  "headline": "Google rolls out Gemini AI agent for workplace tasks",
+  "summary": "Google is globally rolling out a work-focused Gemini agent that operates inside Google Workspace and other connected services. Additionally, users can now create specialized Minis AI agents for individual or team use.",
+  "topStoryId": "google-rolls-out-gemini-ai-agent-for-workplace-tasks",
   "stats": [
     {
       "label": "regulation",
-      "value": "6"
-    },
-    {
-      "label": "industry",
-      "value": "4"
+      "value": "5"
     },
     {
       "label": "ai-agents",
+      "value": "3"
+    },
+    {
+      "label": "india-ai",
       "value": "3"
     }
   ]
