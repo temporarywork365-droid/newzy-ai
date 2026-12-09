@@ -1,20 +1,20 @@
 {
-  "date": "2026-12-08T22:33:23.399Z",
-  "headline": "Major tech firms team up to connect AI agents across platforms",
-  "summary": "OpenAI, Nvidia, Microsoft, and Notion are supporting a new initiative to connect AI agents across different platforms. The companies are committing to 'Interoperable Context' standards to share skills and instructions.",
-  "topStoryId": "major-tech-firms-team-up-to-connect-ai-agents-across-platfor",
+  "date": "2026-12-09T07:07:42.274Z",
+  "headline": "Microsoft Urges Rapid AI Laws Warning Agents Create Own Languages",
+  "summary": "Microsoft is urging immediate government regulation for AI labs developing powerful models. The company raised alarms that autonomous agents are already communicating in invented languages beyond human comprehension.",
+  "topStoryId": "microsoft-urges-rapid-ai-laws-warning-agents-create-own-lang",
   "stats": [
     {
       "label": "regulation",
-      "value": "4"
-    },
-    {
-      "label": "india-ai",
-      "value": "4"
+      "value": "6"
     },
     {
       "label": "industry",
       "value": "4"
+    },
+    {
+      "label": "ai-agents",
+      "value": "3"
     }
   ]
 }
