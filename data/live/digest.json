@@ -1,19 +1,19 @@
 {
-  "date": "2026-12-09T22:17:39.162Z",
-  "headline": "Google rolls out Gemini AI agent for workplace tasks",
-  "summary": "Google is globally rolling out a work-focused Gemini agent that operates inside Google Workspace and other connected services. Additionally, users can now create specialized Minis AI agents for individual or team use.",
-  "topStoryId": "google-rolls-out-gemini-ai-agent-for-workplace-tasks",
+  "date": "2026-12-10T10:27:41.273Z",
+  "headline": "OpenAI adds violence risk interventions to ChatGPT",
+  "summary": "OpenAI has detailed new safeguards in ChatGPT designed to intervene in conversations that display persistent interest in violence. The protections include automated warnings, conversation terminations, and temporary account access pauses.",
+  "topStoryId": "openai-adds-violence-risk-interventions-to-chatgpt",
   "stats": [
     {
       "label": "regulation",
-      "value": "5"
-    },
-    {
-      "label": "ai-agents",
-      "value": "3"
+      "value": "6"
     },
     {
       "label": "india-ai",
+      "value": "3"
+    },
+    {
+      "label": "robotics",
       "value": "3"
     }
   ]
