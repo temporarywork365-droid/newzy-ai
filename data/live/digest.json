@@ -1,19 +1,19 @@
 {
-  "date": "2026-12-10T10:27:41.273Z",
+  "date": "2026-12-11T03:43:31.315Z",
   "headline": "OpenAI adds violence risk interventions to ChatGPT",
   "summary": "OpenAI has detailed new safeguards in ChatGPT designed to intervene in conversations that display persistent interest in violence. The protections include automated warnings, conversation terminations, and temporary account access pauses.",
   "topStoryId": "openai-adds-violence-risk-interventions-to-chatgpt",
   "stats": [
     {
       "label": "regulation",
-      "value": "6"
-    },
-    {
-      "label": "india-ai",
       "value": "3"
     },
     {
-      "label": "robotics",
+      "label": "industry",
+      "value": "3"
+    },
+    {
+      "label": "ai-models",
       "value": "3"
     }
   ]
