@@ -1,20 +1,20 @@
 {
-  "date": "2026-12-13T02:13:18.441Z",
+  "date": "2026-12-13T15:58:41.291Z",
   "headline": "OpenAI introduces GPT-6.3 Astra with native video and audio understanding",
   "summary": "OpenAI is releasing GPT-6.3 Astra as its new flagship AI model designed for greater efficiency. The model can natively perceive both audio and video without relying on older tools that broke inputs into separate text and images.",
   "topStoryId": "openai-introduces-gpt-6-3-astra-with-native-video-and-audio-",
   "stats": [
     {
       "label": "research",
-      "value": "2"
+      "value": "3"
     },
     {
-      "label": "ai-tools",
-      "value": "2"
+      "label": "india-ai",
+      "value": "1"
     },
     {
-      "label": "ai-models",
-      "value": "2"
+      "label": "regulation",
+      "value": "1"
     }
   ]
 }
