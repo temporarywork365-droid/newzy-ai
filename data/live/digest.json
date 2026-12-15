@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-15T01:43:37.499Z",
+  "date": "2026-12-15T21:05:22.843Z",
   "headline": "OpenAI Introduces Skydive for Faster Computer Control",
   "summary": "OpenAI has rolled out a major upgrade to its macOS desktop app called Skydive, which allows the AI to control your computer much faster than a human. Operating on the new GPT-6.1 Terra model, it can click through applications to get tasks done efficiently.",
   "topStoryId": "openai-introduces-skydive-for-faster-computer-control",
@@ -9,11 +9,11 @@
       "value": "3"
     },
     {
-      "label": "india-ai",
+      "label": "companies",
       "value": "2"
     },
     {
-      "label": "research",
+      "label": "regulation",
       "value": "2"
     }
   ]
