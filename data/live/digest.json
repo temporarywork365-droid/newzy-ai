@@ -1,20 +1,20 @@
 {
-  "date": "2026-12-14T06:07:01.111Z",
-  "headline": "OpenAI introduces GPT-6.3 Astra with native video and audio understanding",
-  "summary": "OpenAI is releasing GPT-6.3 Astra as its new flagship AI model designed for greater efficiency. The model can natively perceive both audio and video without relying on older tools that broke inputs into separate text and images.",
-  "topStoryId": "openai-introduces-gpt-6-3-astra-with-native-video-and-audio-",
+  "date": "2026-12-15T01:43:37.499Z",
+  "headline": "OpenAI Introduces Skydive for Faster Computer Control",
+  "summary": "OpenAI has rolled out a major upgrade to its macOS desktop app called Skydive, which allows the AI to control your computer much faster than a human. Operating on the new GPT-6.1 Terra model, it can click through applications to get tasks done efficiently.",
+  "topStoryId": "openai-introduces-skydive-for-faster-computer-control",
   "stats": [
     {
-      "label": "research",
-      "value": "4"
-    },
-    {
       "label": "ai-agents",
-      "value": "1"
+      "value": "3"
     },
     {
       "label": "india-ai",
-      "value": "1"
+      "value": "2"
+    },
+    {
+      "label": "research",
+      "value": "2"
     }
   ]
 }
