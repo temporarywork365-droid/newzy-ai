@@ -1,20 +1,20 @@
 {
-  "date": "2026-12-15T21:05:22.843Z",
-  "headline": "OpenAI Introduces Skydive for Faster Computer Control",
-  "summary": "OpenAI has rolled out a major upgrade to its macOS desktop app called Skydive, which allows the AI to control your computer much faster than a human. Operating on the new GPT-6.1 Terra model, it can click through applications to get tasks done efficiently.",
-  "topStoryId": "openai-introduces-skydive-for-faster-computer-control",
+  "date": "2026-12-16T09:26:50.087Z",
+  "headline": "OpenAI Safety Auditor Goodfire Raises $200 Million at $2.1B Valuation",
+  "summary": "Goodfire, an AI safety auditor launched in 2024 and hired by OpenAI, has raised $200 million. The funding round values the company at $2.1 billion.",
+  "topStoryId": "openai-safety-auditor-goodfire-raises-200-million-at-2-1b-va",
   "stats": [
     {
-      "label": "ai-agents",
+      "label": "companies",
+      "value": "4"
+    },
+    {
+      "label": "india-ai",
       "value": "3"
     },
     {
-      "label": "companies",
-      "value": "2"
-    },
-    {
-      "label": "regulation",
-      "value": "2"
+      "label": "startups",
+      "value": "3"
     }
   ]
 }
