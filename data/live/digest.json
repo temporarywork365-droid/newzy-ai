@@ -1,19 +1,19 @@
 {
-  "date": "2026-12-16T09:26:50.087Z",
-  "headline": "OpenAI Safety Auditor Goodfire Raises $200 Million at $2.1B Valuation",
-  "summary": "Goodfire, an AI safety auditor launched in 2024 and hired by OpenAI, has raised $200 million. The funding round values the company at $2.1 billion.",
-  "topStoryId": "openai-safety-auditor-goodfire-raises-200-million-at-2-1b-va",
+  "date": "2026-12-16T19:35:22.679Z",
+  "headline": "Cyera raises $1 billion for agent safety platform",
+  "summary": "Cyera has raised $1 billion in funding to develop its agent safety cybersecurity platform. The startup is now valued at $20 billion following the investment.",
+  "topStoryId": "cyera-raises-1-billion-for-agent-safety-platform",
   "stats": [
+    {
+      "label": "startups",
+      "value": "4"
+    },
     {
       "label": "companies",
       "value": "4"
     },
     {
-      "label": "india-ai",
-      "value": "3"
-    },
-    {
-      "label": "startups",
+      "label": "regulation",
       "value": "3"
     }
   ]
