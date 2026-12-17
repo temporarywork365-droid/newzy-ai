@@ -1,20 +1,20 @@
 {
-  "date": "2026-12-16T19:35:22.679Z",
+  "date": "2026-12-17T01:07:27.997Z",
   "headline": "Cyera raises $1 billion for agent safety platform",
   "summary": "Cyera has raised $1 billion in funding to develop its agent safety cybersecurity platform. The startup is now valued at $20 billion following the investment.",
   "topStoryId": "cyera-raises-1-billion-for-agent-safety-platform",
   "stats": [
     {
-      "label": "startups",
+      "label": "regulation",
+      "value": "5"
+    },
+    {
+      "label": "india-ai",
       "value": "4"
     },
     {
       "label": "companies",
       "value": "4"
-    },
-    {
-      "label": "regulation",
-      "value": "3"
     }
   ]
 }
