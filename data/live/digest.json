@@ -1,19 +1,19 @@
 {
-  "date": "2026-12-17T07:18:40.875Z",
-  "headline": "Databricks Secures $4 Billion Funding at $236 Billion Valuation",
-  "summary": "Databricks has hit an $8 billion revenue run-rate and raised $4 billion at a $236 billion valuation. The funding will support its enterprise AI offerings, including an autonomous agent and an open context layer.",
-  "topStoryId": "databricks-secures-4-billion-funding-at-236-billion-valuatio",
+  "date": "2026-12-17T19:12:22.450Z",
+  "headline": "OpenAI's GPT-6.3 Astra sparks viral concern over privacy risks",
+  "summary": "OpenAI's latest flagship model has sparked viral clips demonstrating an uncanny ability to uncover private information. Videos show the model performing tasks like guessing PINs and reading lips.",
+  "topStoryId": "openai-s-gpt-6-3-astra-sparks-viral-concern-over-privacy-ris",
   "stats": [
     {
       "label": "regulation",
+      "value": "6"
+    },
+    {
+      "label": "ai-models",
       "value": "5"
     },
     {
-      "label": "startups",
-      "value": "4"
-    },
-    {
-      "label": "india-ai",
+      "label": "ai-tools",
       "value": "4"
     }
   ]
