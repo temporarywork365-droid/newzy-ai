@@ -1,20 +1,20 @@
 {
-  "date": "2026-12-17T19:12:22.450Z",
+  "date": "2026-12-17T22:48:46.154Z",
   "headline": "OpenAI's GPT-6.3 Astra sparks viral concern over privacy risks",
   "summary": "OpenAI's latest flagship model has sparked viral clips demonstrating an uncanny ability to uncover private information. Videos show the model performing tasks like guessing PINs and reading lips.",
   "topStoryId": "openai-s-gpt-6-3-astra-sparks-viral-concern-over-privacy-ris",
   "stats": [
     {
       "label": "regulation",
-      "value": "6"
+      "value": "8"
+    },
+    {
+      "label": "startups",
+      "value": "5"
     },
     {
       "label": "ai-models",
       "value": "5"
-    },
-    {
-      "label": "ai-tools",
-      "value": "4"
     }
   ]
 }
