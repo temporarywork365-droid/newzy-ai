@@ -1,20 +1,20 @@
 {
-  "date": "2026-12-18T07:20:02.660Z",
-  "headline": "OpenAI's GPT-6.3 Astra sparks viral concern over privacy risks",
-  "summary": "OpenAI's latest flagship model has sparked viral clips demonstrating an uncanny ability to uncover private information. Videos show the model performing tasks like guessing PINs and reading lips.",
-  "topStoryId": "openai-s-gpt-6-3-astra-sparks-viral-concern-over-privacy-ris",
+  "date": "2026-12-18T14:20:25.689Z",
+  "headline": "Anthropic Offers Grants to Test AI Biology Discoveries",
+  "summary": "Anthropic says its Claude AI agents generated tens of thousands of potential biology discoveries. The company is now offering up to $100 million in grants to help human scientists test these conjectures in the real world.",
+  "topStoryId": "anthropic-offers-grants-to-test-ai-biology-discoveries",
   "stats": [
     {
       "label": "regulation",
-      "value": "9"
-    },
-    {
-      "label": "india-ai",
-      "value": "6"
+      "value": "8"
     },
     {
       "label": "ai-models",
       "value": "6"
+    },
+    {
+      "label": "india-ai",
+      "value": "4"
     }
   ]
 }
