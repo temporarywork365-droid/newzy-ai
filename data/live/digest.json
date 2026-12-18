@@ -1,20 +1,20 @@
 {
-  "date": "2026-12-18T19:02:04.548Z",
-  "headline": "OpenAI Unveils GPT-Live-1.2 With Full-Duplex Video",
-  "summary": "OpenAI has introduced GPT-Live-1.2, integrating full-duplex video into ChatGPT and its developer API. The model can observe what users share while listening and speaking back in real time.",
-  "topStoryId": "openai-unveils-gpt-live-1-2-with-full-duplex-video",
+  "date": "2026-12-18T22:38:58.801Z",
+  "headline": "Anthropic Offers Grants to Test AI Biology Discoveries",
+  "summary": "Anthropic says its Claude AI agents generated tens of thousands of potential biology discoveries. The company is now offering up to $100 million in grants to help human scientists test these conjectures in the real world.",
+  "topStoryId": "anthropic-offers-grants-to-test-ai-biology-discoveries",
   "stats": [
-    {
-      "label": "ai-models",
-      "value": "7"
-    },
     {
       "label": "regulation",
       "value": "7"
     },
     {
-      "label": "ai-tools",
-      "value": "5"
+      "label": "ai-models",
+      "value": "7"
+    },
+    {
+      "label": "research",
+      "value": "4"
     }
   ]
 }
