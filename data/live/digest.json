@@ -1,20 +1,20 @@
 {
-  "date": "2026-12-19T06:59:17.377Z",
-  "headline": "OpenAI Unveils GPT-Live-1.2 With Full-Duplex Video",
-  "summary": "OpenAI has introduced GPT-Live-1.2, integrating full-duplex video into ChatGPT and its developer API. The model can observe what users share while listening and speaking back in real time.",
-  "topStoryId": "openai-unveils-gpt-live-1-2-with-full-duplex-video",
+  "date": "2026-12-19T17:28:24.919Z",
+  "headline": "OpenAI Launches GPT-Live-1.2 With Real-Time Vision and Voice",
+  "summary": "OpenAI has unveiled GPT-Live-1.2, a model that enables ChatGPT to see, listen, and talk in real-time. The system extends previous audio architectures to handle visual inputs natively.",
+  "topStoryId": "openai-launches-gpt-live-1-2-with-real-time-vision-and-voice",
   "stats": [
     {
-      "label": "regulation",
+      "label": "ai-models",
       "value": "7"
     },
     {
-      "label": "india-ai",
+      "label": "regulation",
       "value": "6"
     },
     {
-      "label": "ai-models",
-      "value": "6"
+      "label": "india-ai",
+      "value": "5"
     }
   ]
 }
