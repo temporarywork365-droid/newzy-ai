@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-19T01:41:58.808Z",
+  "date": "2026-12-19T06:59:17.377Z",
   "headline": "OpenAI Unveils GPT-Live-1.2 With Full-Duplex Video",
   "summary": "OpenAI has introduced GPT-Live-1.2, integrating full-duplex video into ChatGPT and its developer API. The model can observe what users share while listening and speaking back in real time.",
   "topStoryId": "openai-unveils-gpt-live-1-2-with-full-duplex-video",
@@ -9,12 +9,12 @@
       "value": "7"
     },
     {
-      "label": "ai-models",
-      "value": "7"
+      "label": "india-ai",
+      "value": "6"
     },
     {
-      "label": "ai-tools",
-      "value": "5"
+      "label": "ai-models",
+      "value": "6"
     }
   ]
 }
