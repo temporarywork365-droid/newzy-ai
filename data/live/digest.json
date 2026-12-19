@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-19T17:28:24.919Z",
+  "date": "2026-12-19T23:17:30.702Z",
   "headline": "OpenAI Launches GPT-Live-1.2 With Real-Time Vision and Voice",
   "summary": "OpenAI has unveiled GPT-Live-1.2, a model that enables ChatGPT to see, listen, and talk in real-time. The system extends previous audio architectures to handle visual inputs natively.",
   "topStoryId": "openai-launches-gpt-live-1-2-with-real-time-vision-and-voice",
   "stats": [
     {
-      "label": "ai-models",
-      "value": "7"
+      "label": "regulation",
+      "value": "5"
     },
     {
-      "label": "regulation",
-      "value": "6"
+      "label": "ai-models",
+      "value": "5"
     },
     {
       "label": "india-ai",
