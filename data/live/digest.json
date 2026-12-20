@@ -1,20 +1,20 @@
 {
-  "date": "2026-12-20T07:39:22.315Z",
-  "headline": "OpenAI Launches GPT-Live-1.2 With Real-Time Vision and Voice",
-  "summary": "OpenAI has unveiled GPT-Live-1.2, a model that enables ChatGPT to see, listen, and talk in real-time. The system extends previous audio architectures to handle visual inputs natively.",
-  "topStoryId": "openai-launches-gpt-live-1-2-with-real-time-vision-and-voice",
+  "date": "2026-12-20T13:48:44.378Z",
+  "headline": "OpenAI claims solution to major mathematics problem",
+  "summary": "OpenAI announces a solution to a renowned Millennium Prize problem in mathematics. This achievement marks a significant milestone in AI capabilities within complex academic fields.",
+  "topStoryId": "openai-claims-solution-to-major-mathematics-problem",
   "stats": [
-    {
-      "label": "india-ai",
-      "value": "4"
-    },
     {
       "label": "regulation",
       "value": "4"
     },
     {
-      "label": "ai-models",
+      "label": "india-ai",
       "value": "3"
+    },
+    {
+      "label": "ai-models",
+      "value": "2"
     }
   ]
 }
