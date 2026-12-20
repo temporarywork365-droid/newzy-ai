@@ -1,20 +1,20 @@
 {
-  "date": "2026-12-20T13:48:44.378Z",
+  "date": "2026-12-20T17:57:54.439Z",
   "headline": "OpenAI claims solution to major mathematics problem",
   "summary": "OpenAI announces a solution to a renowned Millennium Prize problem in mathematics. This achievement marks a significant milestone in AI capabilities within complex academic fields.",
   "topStoryId": "openai-claims-solution-to-major-mathematics-problem",
   "stats": [
     {
       "label": "regulation",
-      "value": "4"
+      "value": "5"
     },
     {
       "label": "india-ai",
       "value": "3"
     },
     {
-      "label": "ai-models",
-      "value": "2"
+      "label": "research",
+      "value": "1"
     }
   ]
 }
