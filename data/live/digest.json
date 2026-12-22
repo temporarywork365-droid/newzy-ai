@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-22T03:27:19.122Z",
+  "date": "2026-12-22T17:42:08.400Z",
   "headline": "Congress sends chip export bills to president following Nvidia scandal",
   "summary": "Following a large security scandal at Nvidia, Congress passed three chip export control bills and sent them to the president. The House voted overwhelmingly in favor of the package containing the AI OVERWATCH Act, the MATCH Act, and the Chip legislation.",
   "topStoryId": "congress-sends-chip-export-bills-to-president-following-nvid",
   "stats": [
     {
-      "label": "ai-agents",
-      "value": "4"
+      "label": "industry",
+      "value": "5"
     },
     {
-      "label": "industry",
-      "value": "4"
+      "label": "ai-agents",
+      "value": "5"
     },
     {
       "label": "regulation",
