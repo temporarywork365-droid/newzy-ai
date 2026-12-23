@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-23T02:44:28.635Z",
+  "date": "2026-12-23T09:16:08.288Z",
   "headline": "OpenAI Introduces ChatGPT for Financial Services Powered by GPT-6.3 Astra",
   "summary": "OpenAI has launched a new version of ChatGPT tailored for financial services, running on the GPT-6.3 Astra model. The update introduces expanded financial data and better search capabilities.",
   "topStoryId": "openai-introduces-chatgpt-for-financial-services-powered-by-",
@@ -9,12 +9,12 @@
       "value": "6"
     },
     {
-      "label": "industry",
+      "label": "india-ai",
       "value": "5"
     },
     {
-      "label": "india-ai",
-      "value": "5"
+      "label": "industry",
+      "value": "4"
     }
   ]
 }
