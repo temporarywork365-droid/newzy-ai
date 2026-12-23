@@ -1,20 +1,20 @@
 {
-  "date": "2026-12-23T09:16:08.288Z",
-  "headline": "OpenAI Introduces ChatGPT for Financial Services Powered by GPT-6.3 Astra",
-  "summary": "OpenAI has launched a new version of ChatGPT tailored for financial services, running on the GPT-6.3 Astra model. The update introduces expanded financial data and better search capabilities.",
-  "topStoryId": "openai-introduces-chatgpt-for-financial-services-powered-by-",
+  "date": "2026-12-23T16:46:44.972Z",
+  "headline": "Major tech giants commit to massive AI compute deals in 2026",
+  "summary": "Leading tech companies signed massive computing agreements in 2026. The deals establish long-term infrastructure commitments for AI development.",
+  "topStoryId": "major-tech-giants-commit-to-massive-ai-compute-deals-in-2026",
   "stats": [
     {
-      "label": "ai-agents",
+      "label": "industry",
       "value": "6"
+    },
+    {
+      "label": "ai-models",
+      "value": "5"
     },
     {
       "label": "india-ai",
       "value": "5"
-    },
-    {
-      "label": "industry",
-      "value": "4"
     }
   ]
 }
