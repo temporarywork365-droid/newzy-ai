@@ -1,19 +1,19 @@
 {
-  "date": "2026-12-26T22:19:11.220Z",
+  "date": "2026-12-27T01:31:17.869Z",
   "headline": "Anthropic Operates With Thousands of AI Agents",
   "summary": "Anthropic is currently operated by tens of thousands of AI agents. Human employees struggle to keep up with the automated workflow.",
   "topStoryId": "anthropic-operates-with-thousands-of-ai-agents",
   "stats": [
     {
+      "label": "india-ai",
+      "value": "2"
+    },
+    {
       "label": "industry",
-      "value": "4"
+      "value": "2"
     },
     {
       "label": "research",
-      "value": "1"
-    },
-    {
-      "label": "regulation",
       "value": "1"
     }
   ]
