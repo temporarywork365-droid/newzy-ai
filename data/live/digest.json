@@ -1,19 +1,19 @@
 {
-  "date": "2026-12-30T14:38:23.919Z",
+  "date": "2026-12-30T20:54:17.911Z",
   "headline": "FBI investigates cyberattack and theft of Google Gemini AI code",
   "summary": "The FBI is investigating a cyberattack against Google where hackers stole code from two Gemini AI models. Google is working alongside the agency to address the security incident.",
   "topStoryId": "fbi-investigates-cyberattack-and-theft-of-google-gemini-ai-c",
   "stats": [
     {
       "label": "industry",
-      "value": "5"
+      "value": "6"
     },
     {
       "label": "companies",
       "value": "4"
     },
     {
-      "label": "startups",
+      "label": "ai-agents",
       "value": "4"
     }
   ]
