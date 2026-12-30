@@ -1,20 +1,20 @@
 {
-  "date": "2026-12-30T00:12:30.347Z",
-  "headline": "Trump Permits Tougher AI Chip Export Restrictions Without Signing the Bill",
-  "summary": "President Donald Trump announced he will not sign a bill restricting China's access to advanced AI chips, though he will allow it to become law. In a post on Truth Social, he criticized the measure as misguided and harmful to relations with China.",
-  "topStoryId": "trump-permits-tougher-ai-chip-export-restrictions-without-si",
+  "date": "2026-12-30T06:26:51.461Z",
+  "headline": "Researchers allege OpenAI and Anthropic weakened safety checks",
+  "summary": "Sworn statements from seven current and former researchers accuse OpenAI and Anthropic of easing safety safeguards and rushing reviews before launching new models.",
+  "topStoryId": "researchers-allege-openai-and-anthropic-weakened-safety-chec",
   "stats": [
     {
       "label": "industry",
-      "value": "8"
-    },
-    {
-      "label": "companies",
-      "value": "5"
+      "value": "7"
     },
     {
       "label": "startups",
       "value": "5"
+    },
+    {
+      "label": "companies",
+      "value": "4"
     }
   ]
 }
