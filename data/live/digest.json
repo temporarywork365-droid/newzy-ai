@@ -1,19 +1,19 @@
 {
-  "date": "2026-12-30T20:54:17.911Z",
-  "headline": "FBI investigates cyberattack and theft of Google Gemini AI code",
-  "summary": "The FBI is investigating a cyberattack against Google where hackers stole code from two Gemini AI models. Google is working alongside the agency to address the security incident.",
-  "topStoryId": "fbi-investigates-cyberattack-and-theft-of-google-gemini-ai-c",
+  "date": "2026-12-31T01:30:37.017Z",
+  "headline": "Oracle Secures Massive Loan to Fund OpenAI Chip Development",
+  "summary": "Oracle has arranged a massive loan involving Broadcom to support OpenAI's custom hardware initiatives. The partnership centers around the Jalapeño AI chip initially unveiled by OpenAI and Broadcom.",
+  "topStoryId": "oracle-secures-massive-loan-to-fund-openai-chip-development",
   "stats": [
     {
       "label": "industry",
       "value": "6"
     },
     {
-      "label": "companies",
+      "label": "regulation",
       "value": "4"
     },
     {
-      "label": "ai-agents",
+      "label": "companies",
       "value": "4"
     }
   ]
