@@ -1,20 +1,20 @@
 {
-  "date": "2026-12-31T01:30:37.017Z",
+  "date": "2026-12-31T16:38:36.513Z",
   "headline": "Oracle Secures Massive Loan to Fund OpenAI Chip Development",
   "summary": "Oracle has arranged a massive loan involving Broadcom to support OpenAI's custom hardware initiatives. The partnership centers around the Jalapeño AI chip initially unveiled by OpenAI and Broadcom.",
   "topStoryId": "oracle-secures-massive-loan-to-fund-openai-chip-development",
   "stats": [
     {
+      "label": "india-ai",
+      "value": "5"
+    },
+    {
       "label": "industry",
-      "value": "6"
+      "value": "5"
     },
     {
       "label": "regulation",
-      "value": "4"
-    },
-    {
-      "label": "companies",
-      "value": "4"
+      "value": "3"
     }
   ]
 }
