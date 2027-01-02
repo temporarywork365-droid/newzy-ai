@@ -1,19 +1,19 @@
 {
-  "date": "2027-01-01T23:43:52.927Z",
-  "headline": "New technology laws take effect in multiple states",
-  "summary": "New laws impacting AI and social media users have taken effect across various states to curb online hazards and energy costs. The regulations include transparency mandates for frontier AI companies and restrictions on algorithmic feeds.",
-  "topStoryId": "new-technology-laws-take-effect-in-multiple-states",
+  "date": "2027-01-02T10:51:14.841Z",
+  "headline": "Oracle Secures Massive Loan to Fund OpenAI Chip Development",
+  "summary": "Oracle has arranged a massive loan involving Broadcom to support OpenAI's custom hardware initiatives. The partnership centers around the Jalapeño AI chip initially unveiled by OpenAI and Broadcom.",
+  "topStoryId": "oracle-secures-massive-loan-to-fund-openai-chip-development",
   "stats": [
-    {
-      "label": "india-ai",
-      "value": "3"
-    },
     {
       "label": "regulation",
       "value": "2"
     },
     {
       "label": "industry",
+      "value": "2"
+    },
+    {
+      "label": "india-ai",
       "value": "2"
     }
   ]
